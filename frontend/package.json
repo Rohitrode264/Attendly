@@ -1,0 +1,30 @@
+{
+  "name": "ncp-attendance-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5175",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --port 5175"
+  },
+  "dependencies": {
+    "@material/material-color-utilities": "^0.3.0",
+    "@tailwindcss/vite": "^4.0.0",
+    "axios": "^1.7.9",
+    "date-fns": "^4.4.0",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-day-picker": "^10.0.2",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.2.0",
+    "tailwindcss": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "~5.7.3",
+    "vite": "^6.1.1"
+  }
+}
